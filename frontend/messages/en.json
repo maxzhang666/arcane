@@ -1391,6 +1391,7 @@
   "swarm_easy_join_action": "Easy Join",
   "swarm_easy_join_no_candidates": "No enabled Remote Agents with join permission are available.",
   "swarm_easy_join_targets_required": "Select at least one Remote Agent.",
+  "swarm_manager": "Manager",
   "worker": "Worker",
   "swarm_easy_join_data_path_placeholder": "Data-path address (optional)",
   "swarm_easy_join_manager_addresses_help": "Leave blank to use the manager addresses discovered from this cluster. Any address you enter must be reachable from every selected Docker host, for example 100.64.0.10:2377.",
