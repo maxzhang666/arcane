@@ -1391,6 +1391,7 @@
   "swarm_easy_join_action": "快速加入",
   "swarm_easy_join_no_candidates": "没有可用且已启用加入权限的远程 Agent。",
   "swarm_easy_join_targets_required": "请至少选择一个远程 Agent。",
+  "swarm_manager": "管理节点",
   "worker": "工作节点",
   "swarm_easy_join_data_path_placeholder": "数据路径地址（可选）",
   "swarm_easy_join_manager_addresses_help": "若要使用从该集群中发现的管理节点地址，请留空。您输入的任何地址都必须可从每个已选定的 Docker 主机访问，例如 100.64.0.10:2377。",
