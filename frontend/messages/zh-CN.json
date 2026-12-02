@@ -2833,7 +2833,7 @@
   "update_center_step_reload": "重新加载页面",
   "update_center_estimated": "此过程通常不超过一分钟。",
   "update_center_complete": "更新完成。",
-  "upgrade_build_changed_title": "《奥术》已更新",
+  "upgrade_build_changed_title": "Arcane 已更新",
   "upgrade_build_changed_description": "请刷新页面以开始使用新版本。",
   "auto_start": "自动启动",
   "api_key_name_placeholder": "输入此 API 密钥的名称",
